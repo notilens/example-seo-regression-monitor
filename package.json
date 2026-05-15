@@ -1,0 +1,24 @@
+{
+  "name": "seo-monitor",
+  "version": "1.0.0",
+  "description": "AI-powered SEO regression monitor with NotiLens alerts",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "npx tsx --env-file=.env src/index.ts",
+    "start": "node --env-file=.env dist/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "openai": "^4.80.0",
+    "@notilens/notilens": "^0.5.2",
+    "cheerio": "^1.0.0",
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
